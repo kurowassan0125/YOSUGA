@@ -139,4 +139,4 @@ All specifications are development targets rather than confirmed capabilities. R
 
 掲載内容は開発目標であり、完成済みの機能ではありません。第三者の規格・部品・ソフトウェアへの言及は提携、公認、認証を意味しません。詳細設計資料、内部原価試算は公開対象外です。
 
-© 2026 YOSUGA Project.
+© 2026 YOSUGA Project. All rights reserved.
