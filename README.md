@@ -68,4 +68,4 @@ All features, specifications and availability are preliminary development target
 
 掲載内容はすべて開発目標であり、完成済みの機能や販売を保証するものではありません。詳細設計図、回路図、企業間の非公開連絡、内部原価試算は掲載しません。第三者の名称への言及は提携や公認を意味しません。
 
-© 2026 YOSUGA Project.
+© 2026 YOSUGA Project. All rights reserved.
