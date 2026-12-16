@@ -21,7 +21,7 @@ A modular, low-profile mechanical keyboard designed around a one-piece Alice 65%
 - Fixed, non-split Alice 65% layout / 固定式・非分離一体型Alice 65%配列
 - Gateron low-profile mechanical switches, hot-swap / Gateronロープロファイルメカニカルスイッチ・ホットスワップ
 - Gasket mount / ガスケットマウント
-- Aluminum frame and ABS bottom housing / アルミフレーム・ABS底面筐体（通常仕様）
+- Full CNC-machined aluminum housing (standard configuration) / フルCNC加工アルミ筐体（通常仕様）
 - USB Type-C connectivity / USB Type-C接続
 - Detachable magnetic modules on the left, right, top and center / 左右・上部・中央の磁気着脱式拡張モジュール
 - Open interface specification and open-source firmware target; ZMK and Zephyr under evaluation / 接続規格の公開・オープンソースファームウェアを目標とし、ZMK・Zephyrを検討
