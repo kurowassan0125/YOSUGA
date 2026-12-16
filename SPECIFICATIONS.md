@@ -14,7 +14,7 @@ YOSUGA — Public development overview / 公開開発仕様
 | Switches / スイッチ | Gateron low-profile mechanical; exact generation under evaluation / ロープロファイルメカニカル、世代は検討中 |
 | Switch replacement / 交換 | Hot-swap target / ホットスワップ |
 | Mount / マウント | Gasket mount |
-| Enclosure / 筐体 | Aluminum frame and ABS bottom in standard finishes / 通常仕様はアルミフレーム＋ABS底面 |
+| Enclosure / 筐体 | Full CNC-machined aluminum housing in standard finishes / 通常仕様はフルCNC加工アルミ筐体 |
 | Host connectivity / ホスト接続 | USB Type-C; wireless under evaluation / USB Type-C、無線対応は検討中 |
 | Expansion / 拡張 | Left, right, top and center / 左右・上部・中央 |
 | Firmware / ファームウェア | Open-source target; ZMK / Zephyr candidates / OSS化を目標、ZMK・Zephyrを検討 |
